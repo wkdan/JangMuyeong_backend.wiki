@@ -44,10 +44,10 @@
 #### Response
 ```json
 {
-  "data": {
-    "accountId": 1,
-    "accountNo": "123-456",
-  }
+    "data": {
+      "accountId": 1,
+      "accountNo": "123-456",
+    }
 }
 ```
 
@@ -63,7 +63,7 @@
 #### Response
 ```json
 {
-  "data": null
+    "data": null
 }
 ```
 
