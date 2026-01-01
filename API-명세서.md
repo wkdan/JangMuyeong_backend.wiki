@@ -46,7 +46,7 @@
 {
     "data": {
       "accountId": 1,
-      "accountNo": "123-456",
+      "accountNo": "123-456"
     }
 }
 ```
@@ -162,7 +162,7 @@
         "fromAccountNo": "123-456",
         "toAccountId": 2,
         "toAccountNo": "789-000",
-        "amount": 1000,
+        "amount": 100000,
         "fee": 1000,
         "fromBalance": 89000,
         "toBalance": 100000
@@ -194,6 +194,7 @@
             "occurredAt": "2026-01-01T12:25:31.028702Z",
             "balanceAfter": 89000
         }
+    ]
 }
 ```
 
