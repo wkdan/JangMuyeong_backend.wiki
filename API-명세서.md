@@ -13,8 +13,6 @@
 
 ```json
 {
-  "code": "SUCCESS",
-  "message": "success",
   "data": {}
 }
 ```
@@ -46,11 +44,9 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
   "data": {
     "accountId": 1,
     "accountNo": "123-456",
-    "balance": 0
   }
 }
 ```
@@ -67,7 +63,6 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
   "data": null
 }
 ```
@@ -88,10 +83,11 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
-  "data": {
-    "balance": 100000
-  }
+    "data": {
+        "accountId": 1,
+        "accountNo": "123-456",
+        "balance": 100000
+    }
 }
 ```
 
@@ -113,10 +109,11 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
-  "data": {
-    "balance": 50000
-  }
+    "data": {
+        "accountId": 1,
+        "accountNo": "123-456",
+        "balance": 50000
+    }
 }
 ```
 
@@ -129,10 +126,11 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
-  "data": {
-    "balance": 50000
-  }
+    "data": {
+        "accountId": 1,
+        "accountNo": "123-456",
+        "balance": 50000
+    }
 }
 ```
 
@@ -159,12 +157,16 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
-  "data": {
-    "fromAccountBalance": 89000,
-    "toAccountBalance": 100000,
-    "fee": 1000
-  }
+    "data": {
+        "fromAccountId": 1,
+        "fromAccountNo": "123-456",
+        "toAccountId": 2,
+        "toAccountNo": "789-000",
+        "amount": 1000,
+        "fee": 1000,
+        "fromBalance": 89000,
+        "toBalance": 100000
+    }
 }
 ```
 
@@ -182,18 +184,16 @@
 #### Response
 ```json
 {
-  "code": "SUCCESS",
-  "data": [
-    {
-      "id": 10,
-      "type": "TRANSFER_OUT",
-      "counterpartyAccountId": 2,
-      "amount": 100000,
-      "feeAmount": 1000,
-      "occurredAt": "2026-01-01T10:33:38",
-      "balanceAfter": 89000
-    }
-  ]
+    "data": [
+        {
+            "id": 10,
+            "type": "TRANSFER_OUT",
+            "counterpartyAccountId": 2,
+            "amount": 100000,
+            "feeAmount": 1000,
+            "occurredAt": "2026-01-01T12:25:31.028702Z",
+            "balanceAfter": 89000
+        }
 }
 ```
 
